@@ -1,3 +1,4 @@
+// This ensures your JavaScript runs after the entire HTML document has been loaded.
 document.addEventListener("DOMContentLoaded", function () {
   const form = document.getElementById("registration-form");
 
